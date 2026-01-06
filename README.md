@@ -1,46 +1,34 @@
 # Hi there, I'm Achal Goyal! 👋
 
-### 👨‍💻 Programmer | Flutter Developer | Student
+I am a **Motivated Programmer** and **2nd Year BCA Student** from Indore, India. I am passionate about building cross-platform mobile apps and exploring the world of AI.
 
-I am a motivated and curious programmer currently exploring and learning new technologies. I am open to new challenges and seeking to leverage my coding skills in a professional role. Passionate about problem-solving and ready to contribute immediately.
+I am **currently seeking professional opportunities** to leverage my coding skills. I am ready to contribute, adapt, and solve real-world problems.
 
-- 🌍 I'm based in **Indore, Madhya Pradesh**
-- 🖥️ **Portfolio:** [Check out my Website](https://AchalG2380.github.io)
-- ✉️ **Contact:** [achalgoyal18@gmail.com](mailto:achalgoyal18@gmail.com)
-- 🤝 **Open for:** Internships, Junior Developer roles, and Hackathon teams.
-
----
-
-### 🛠️ Technical Skills
-
-| **Category** | **Technologies** |
-|:---:|:---|
-| **Languages** | Python, Java, Dart, JavaScript, C, SQL |
-| **Frontend** | Flutter, HTML, CSS |
-| **Backend** | Node.js, Firebase |
-| **Tools** | Git, GitHub, VS Code, Unreal Engine |
-| **Interests** | AI, Mobile Dev, Game Dev, 3D Modeling |
+- 🔭 I’m currently working on **Flutter Applications & Python Projects**.
+- 🚀 **Hackathon Enthusiast:** Selected for IIT Indore Hackathon & attended GDG DevFest.
+- 👨‍💻 Check out my Portfolio: **[AchalG2380.github.io](https://AchalG2380.github.io)**
+- ⚡ Fun fact: I am also skilled in **Video Editing** and **3D Modeling (Unreal Engine)**.
 
 ---
 
-### 🚀 Recent Updates
-- 🎓 Studying **BCA (2nd Year)** at Prestige Institute of Management and Research.
-- 🏆 Selected for **IIT Indore Hackathon** (Face Recognition Project).
-- 📱 Building cross-platform apps using **Flutter**.
+### 🛠️ Languages & Tools
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+</p>
 
 ---
 
-<div align="center">
-  <a href="https://linkedin.com/in/achal-goyal-8bb563353">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://AchalG2380.github.io">
-    <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=html5&logoColor=white" alt="Portfolio" />
-  </a>
-</div>
+### 📫 Connect with Me
 
-<div align="center">
-  <br>
-  <img src="https://github-readme-stats.vercel.app/api?username=AchalG2380&show_icons=true&theme=radical&hide_border=true" alt="Achal's Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AchalG2380&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
-</div>
+- **Portfolio:** [https://AchalG2380.github.io](https://AchalG2380.github.io)
+- **LinkedIn:** [www.linkedin.com/in/achal-goyal-8bb563353](https://www.linkedin.com/in/achal-goyal-8bb563353)
+- **Email:** achalgoyal18@gmail.com
